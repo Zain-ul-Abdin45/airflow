@@ -67,7 +67,7 @@ database is listening for new connections.
 
 Usage
 ^^^^^
-Use the :class:`~airflow.providers.common.sql.operators.SQLExecuteQueryOperator` to execute
+Use the :class:`~airflow.providers.common.sql.operators.sql.SQLExecuteQueryOperator` to execute
 commands against a database (or data storage) accessible via a JDBC driver.
 
 The :doc:`JDBC Connection <connections/jdbc>` must be passed as

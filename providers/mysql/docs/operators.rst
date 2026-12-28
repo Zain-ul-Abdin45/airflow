@@ -22,7 +22,7 @@
 How-to Guide for Mysql using SQLExecuteQueryOperator
 ====================================================
 
-Use the :class:`~airflow.providers.common.sql.operators.SQLExecuteQueryOperator` to execute
+Use the :class:`~airflow.providers.common.sql.operators.sql.SQLExecuteQueryOperator` to execute
 SQL commands in a `MySql <https://dev.mysql.com/doc/>`__ database.
 
 Previously, MySqlOperator was used to perform this kind of operation. But after deprecation it was removed. Please use SQLExecuteQueryOperator instead.

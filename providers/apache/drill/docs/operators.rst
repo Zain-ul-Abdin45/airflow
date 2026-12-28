@@ -22,7 +22,7 @@ Connect to Apache Drill via SQLExecuteQueryOperator
 Prerequisite
 ------------
 
-Use :class:`~airflow.providers.common.sql.operators.SQLExecuteQueryOperator`,
+Use :class:`~airflow.providers.common.sql.operators.sql.SQLExecuteQueryOperator`,
 to execute SQL commands in  `Drill <https://drill.apache.org/>`__ query engine.
 
 To connect to Drill, you must configure a :doc:`Drill Connection <connections/drill>` and can pass that as ``conn_id`` to SQLExecuteQueryOperator.
